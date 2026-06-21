@@ -1,0 +1,1068 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Myntra Clone</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbarcolor sticky-top">
+    <div class="container-fluid ">
+
+      <a class="navbar-brand" href="#">
+        <img class="navbar-logo"
+          src="https://cdn.freelogovectors.net/wp-content/uploads/2021/02/myntra-logo-freelogovectors.net_.png"
+          alt="Myntra" style="  width: 53px; height: 36px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" style="  font-size: 14px;
+    letter-spacing: 0.3px; padding: 0 30px ; font-weight: 700;       ">
+          <li class="nav-item nav-item-s men-menu dropdown-hover-wrapper">
+            <a class="nav-link text-dark fw-bold" href="#">MEN</a>
+
+            <div class="mega-dropdown-panel">
+              <div class="container-fluid d-flex justify-content-between p-4 bg-white">
+
+               
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Topwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Casual Shirts</a></li>
+                    <li><a href="#">Formal Shirts</a></li>
+                    <li><a href="#">Sweatshirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Jackets</a></li>
+                  </ul>
+
+                  <h6 class="column-heading mt-3">Indian & Festive Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Kurtas & Kurta Sets</a></li>
+                    <li><a href="#">Sherwanis</a></li>
+                  </ul>
+                </div>
+
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Bottomwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Casual Trousers</a></li>
+                    <li><a href="#">Formal Trousers</a></li>
+                    <li><a href="#">Shorts</a></li>
+                  </ul>
+                </div>
+
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Footwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Casual Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                  </ul>
+                </div>
+
+                
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Sports & Active Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Sports Sandals</a></li>
+                    <li><a href="#">Active T-Shirts</a></li>
+                  </ul>
+                </div>
+
+                
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Fashion Accessories</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Wallets</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item nav-item-s women-menu dropdown-hover-wrapper">
+            <a class="nav-link text-dark fw-bold" href="#">WOMEN</a>
+            <div class="mega-dropdown-panel">
+              <div class="container-fluid d-flex justify-content-between p-4 bg-white">
+
+                <!-- Column 1: Topwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Topwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Casual Shirts</a></li>
+                    <li><a href="#">Formal Shirts</a></li>
+                    <li><a href="#">Sweatshirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Jackets</a></li>
+                  </ul>
+
+                  <h6 class="column-heading mt-3">Indian & Festive Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Kurtas & Kurta Sets</a></li>
+                    <li><a href="#">Sherwanis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 2: Bottomwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Bottomwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Casual Trousers</a></li>
+                    <li><a href="#">Formal Trousers</a></li>
+                    <li><a href="#">Shorts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 3: Footwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Footwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Casual Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 4: Sports & Active Wear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Sports & Active Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Sports Sandals</a></li>
+                    <li><a href="#">Active T-Shirts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 5: Fashion Accessories -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Fashion Accessories</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Wallets</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item-s kids-menu dropdown-hover-wrapper">
+            <a class="nav-link text-dark fw-bold" href="#" role="button">
+              KIDS
+            </a>
+            <div class="mega-dropdown-panel">
+              <div class="container-fluid d-flex justify-content-between p-4 bg-white">
+
+                <!-- Column 1: Topwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Topwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Casual Shirts</a></li>
+                    <li><a href="#">Formal Shirts</a></li>
+                    <li><a href="#">Sweatshirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Jackets</a></li>
+                  </ul>
+
+                  <h6 class="column-heading mt-3">Indian & Festive Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Kurtas & Kurta Sets</a></li>
+                    <li><a href="#">Sherwanis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 2: Bottomwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Bottomwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Casual Trousers</a></li>
+                    <li><a href="#">Formal Trousers</a></li>
+                    <li><a href="#">Shorts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 3: Footwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Footwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Casual Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 4: Sports & Active Wear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Sports & Active Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Sports Sandals</a></li>
+                    <li><a href="#">Active T-Shirts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 5: Fashion Accessories -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Fashion Accessories</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Wallets</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item-s home-menu dropdown-hover-wrapper">
+            <a class="nav-link text-dark fw-bold">HOME</a>
+            <div class="mega-dropdown-panel">
+              <div class="container-fluid d-flex justify-content-between p-4 bg-white">
+
+                <!-- Column 1: Topwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Topwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Casual Shirts</a></li>
+                    <li><a href="#">Formal Shirts</a></li>
+                    <li><a href="#">Sweatshirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Jackets</a></li>
+                  </ul>
+
+                  <h6 class="column-heading mt-3">Indian & Festive Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Kurtas & Kurta Sets</a></li>
+                    <li><a href="#">Sherwanis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 2: Bottomwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Bottomwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Casual Trousers</a></li>
+                    <li><a href="#">Formal Trousers</a></li>
+                    <li><a href="#">Shorts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 3: Footwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Footwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Casual Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 4: Sports & Active Wear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Sports & Active Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Sports Sandals</a></li>
+                    <li><a href="#">Active T-Shirts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 5: Fashion Accessories -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Fashion Accessories</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Wallets</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item-s beauty-menu dropdown-hover-wrapper">
+            <a class="nav-link text-dark fw-bold">BEAUTY</a>
+            <div class="mega-dropdown-panel">
+              <div class="container-fluid d-flex justify-content-between p-4 bg-white">
+
+                <!-- Column 1: Topwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Topwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Casual Shirts</a></li>
+                    <li><a href="#">Formal Shirts</a></li>
+                    <li><a href="#">Sweatshirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Jackets</a></li>
+                  </ul>
+
+                  <h6 class="column-heading mt-3">Indian & Festive Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Kurtas & Kurta Sets</a></li>
+                    <li><a href="#">Sherwanis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 2: Bottomwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Bottomwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Casual Trousers</a></li>
+                    <li><a href="#">Formal Trousers</a></li>
+                    <li><a href="#">Shorts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 3: Footwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Footwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Casual Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 4: Sports & Active Wear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Sports & Active Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Sports Sandals</a></li>
+                    <li><a href="#">Active T-Shirts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 5: Fashion Accessories -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Fashion Accessories</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Wallets</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item-s genz-menu dropdown-hover-wrapper">
+            <a class="nav-link text-dark fw-bold">GENZ</a>
+            <div class="mega-dropdown-panel">
+              <div class="container-fluid d-flex justify-content-between p-4 bg-white">
+
+                <!-- Column 1: Topwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Topwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Casual Shirts</a></li>
+                    <li><a href="#">Formal Shirts</a></li>
+                    <li><a href="#">Sweatshirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Jackets</a></li>
+                  </ul>
+
+                  <h6 class="column-heading mt-3">Indian & Festive Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Kurtas & Kurta Sets</a></li>
+                    <li><a href="#">Sherwanis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 2: Bottomwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Bottomwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Casual Trousers</a></li>
+                    <li><a href="#">Formal Trousers</a></li>
+                    <li><a href="#">Shorts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 3: Footwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Footwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Casual Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 4: Sports & Active Wear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Sports & Active Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Sports Sandals</a></li>
+                    <li><a href="#">Active T-Shirts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 5: Fashion Accessories -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Fashion Accessories</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Wallets</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+          <li class="nav-item nav-item-s studio-menu dropdown-hover-wrapper">
+            <a style="position: relative;" class="nav-link text-dark fw-bold">STUDIO<span
+                class=" position-absolute top-1 start-100 rounded-pill "
+                style="color: #F41CB2; font-size: 10px;">NEW</span></a>
+            <div class="mega-dropdown-panel">
+              <div class="container-fluid d-flex justify-content-between p-4 bg-white">
+
+                <!-- Column 1: Topwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Topwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Casual Shirts</a></li>
+                    <li><a href="#">Formal Shirts</a></li>
+                    <li><a href="#">Sweatshirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Jackets</a></li>
+                  </ul>
+
+                  <h6 class="column-heading mt-3">Indian & Festive Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Kurtas & Kurta Sets</a></li>
+                    <li><a href="#">Sherwanis</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 2: Bottomwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Bottomwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Casual Trousers</a></li>
+                    <li><a href="#">Formal Trousers</a></li>
+                    <li><a href="#">Shorts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 3: Footwear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Footwear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Casual Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sneakers</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 4: Sports & Active Wear -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Sports & Active Wear</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Sports Sandals</a></li>
+                    <li><a href="#">Active T-Shirts</a></li>
+                  </ul>
+                </div>
+
+                <!-- Column 5: Fashion Accessories -->
+                <div class="dropdown-column">
+                  <h6 class="column-heading">Fashion Accessories</h6>
+                  <ul class="column-links">
+                    <li><a href="#">Wallets</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Perfumes</a></li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+          </li>
+        </ul>
+        <div class="search-container flex-grow-1 mx-4">
+          <span class="search-icon">
+            <svg xmlns="http://w3.org" width="14" height="14" fill="#696e79" class="bi bi-search" viewBox="0 0 16 16">
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+            </svg>
+          </span>
+          <input class="form-control custom-search" type="search" placeholder="Search for products, brands and more">
+        </div>
+        <div class="d-flex align-items-center gap-4 ms-auto utility-nav">
+
+          <div class="action-item">
+            <i class="bi bi-person"></i>
+            <span>Profile</span>
+          </div>
+
+          <div class="action-item">
+            <i class="bi bi-heart"></i>
+            <span>Wishlist</span>
+          </div>
+
+          <div class="action-item">
+            <i class="bi bi-bag"></i>
+            <span>Bag</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </nav>
+  <main>
+    <!-- Promotional Banner Section -->
+    <div class="container-fluid promo-section px-2 px-md-5 mt-4">
+      <div class="row justify-content-center">
+        <!-- FIXED: Added max-width here directly to cap the top banner's expansion size -->
+        <div class="col-12 text-center">
+          <a href="products.html?category=offers" class="promo-link">
+            <img style="height: auto; width: 100%;"
+              src="https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/5/V1gbkXTS_6ff20a34fa064437a836da2793064700.jpg"
+              alt="Get 25% Off - Coupon Code MYNTRASAVE" class="img-fluid promo-banner-img">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Hero Carousel Slider Section -->
+    <!-- FIXED: Removed px-2, px-md-5, and inline border styles to allow full-width bleeding -->
+    <div class="container-fluid hero-carousel-section p-0 mt-4">
+      <div class="row g-0 justify-content-center">
+        <div class="col-12">
+
+          <div id="myntraHeroSlider" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Updated Indicators Panel -->
+            <div class="carousel-indicators custom-dots">
+              <button type="button" data-bs-target="#myntraHeroSlider" data-bs-slide-to="0" class="active"
+                aria-current="true"></button>
+              <button type="button" data-bs-target="#myntraHeroSlider" data-bs-slide-to="1"></button>
+              <button type="button" data-bs-target="#myntraHeroSlider" data-bs-slide-to="2"></button>
+              <button type="button" data-bs-target="#myntraHeroSlider" data-bs-slide-to="3"></button>
+            </div>
+
+            <!-- Carousel Slides Matrix -->
+            <div class="carousel-inner">
+
+              <!-- Slide 1 (Active) -->
+              <div class="carousel-item active" data-bs-interval="3000">
+                <a href="products.html?category=offers">
+                  <img
+                    src="https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2025/AUGUST/25/0pfZkpSF_60a17fdbda0a4622b8bd1f79585836c0.png"
+                    class="hero-img" alt="HRX Activewear">
+                </a>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item" data-bs-interval="3000">
+                <a href="products.html?category=offers">
+                  <img
+                    src="https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/7/25/179e278f-77ee-44c2-bf39-9f00b0cd08e01658752429301-Handbags_Desk.jpg"
+                    class="hero-img" alt="Handbags Sale">
+                </a>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-item" data-bs-interval="3000">
+                <a href="products.html?category=offers">
+                  <img
+                    src="https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/7/25/9be788ff-39a4-4214-99d0-fc97505aae5a1658752545685-USPA_Desk_Banner.jpg"
+                    class="hero-img" alt="Fashion Offer">
+                </a>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="carousel-item" data-bs-interval="3000">
+                <a href="products.html?category=offers">
+                  <img
+                    src="https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/5/31/4031994d-9092-4aa7-aea1-f52f2ae5194f1654006594976-Activewear_DK.jpg"
+                    class="hero-img" alt="Coupon Sale Banner">
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- =========================
+     COUPON DRAWER
+========================= -->
+
+    <div class="offer-widget">
+
+      <div class="offer-tab" id="offerTab">
+        <span class="arrow" id="offerArrow">❯</span>
+        <span>UPTO ₹200 OFF</span>
+      </div>
+
+      <div class="offer-drawer" id="offerDrawer">
+
+        <div class="offer-header">
+          <h2>200 OFF</h2>
+          <button id="closeCouponDrawer">✕</button>
+        </div>
+
+        <div class="offer-content">
+
+          <p class="offer-title">
+            Avail Upto ₹200 OFF
+          </p>
+
+          <div class="coupon-box">
+            <p>Coupon Code</p>
+            <h4>MYNTRASAVE</h4>
+            <small>Applicable on first order</small>
+          </div>
+
+          <button class="signup-btn">
+            SIGN UP NOW →
+          </button>
+
+          <div class="offer-features">
+            <div>✓ Genuine Products</div>
+            <div>✓ Try & Buy</div>
+            <div>✓ Easy Returns</div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- =========================
+     NOTIFICATION WIDGET
+========================= -->
+
+    <div class="notification-widget">
+
+      <div id="offerTrigger" class="offer-trigger">
+
+        🔔 Off
+
+        <span class="offer-count">
+          1
+        </span>
+
+      </div>
+
+      <div id="offerPanel" class="offer-panel">
+
+        <div class="offer-header">
+
+          <h4>Latest Offers</h4>
+
+          <span id="closeNotificationPanel">
+            ✕
+          </span>
+
+        </div>
+
+        <div class="offer-list">
+
+          <div class="offer-item">
+
+            <img
+              src="https://assets.myntassets.com/assets/images/2026/JUNE/10/mIcJyI5l_909331ed5bb1485ca8c88d7d11d7382f.jpg">
+
+            <div>
+              OMG ‼️ It's the End Of Reason Sale
+              <br>
+              <small>7 days ago</small>
+            </div>
+
+          </div>
+
+          <div class="offer-item">
+
+            <img
+              src="https://assets.myntassets.com/assets/images/2026/JUNE/10/mIcJyI5l_909331ed5bb1485ca8c88d7d11d7382f.jpg">
+
+            <div>
+              End Of Reason Sale is ON 🚀
+              <br>
+              <small>16 days ago</small>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <section class="shop-category">
+      <div class="container-fluid px-4">
+        <div class="shop-c"
+          style="width: 100%; height: 200px; display: flex; align-items: center;letter-spacing: 0.3px ; ">
+          <h2 class="category-title">SHOP BY CATEGORY</h2>
+        </div>
+
+
+        <div class="row g-1">
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/vDzdVpAN_c68dace27f9947bebc9aec1924fdb316.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/m0P6G8rD_a502801216244c4682db716ed6cb2802.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/oFgyKUkR_4032eec0f23b4f4abd82038a84541509.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/vHNvQt7Z_34703c56453d4368b2becd80de00cebb.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/JhNKQ41j_24d47e2ee4844ac7a04ca6065891815f.jpg"
+              alt="">
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/TaRkAho2_e1da787543e54a27ae8cf3dabdb9652f.jpg"
+              alt="">
+
+          </div>
+        </div>
+        <div class="row g-1">
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/i2Caa24E_d84b143c49d44d1785288617439aa312.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/XBZz9dvs_f7e0ef9f08b24004b8ce629af1952703.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/oFgyKUkR_4032eec0f23b4f4abd82038a84541509.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/SgwsQyP3_6a3abdfe1aa54029927b695ca925ce1d.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/8EdCaOxR_2a7386705bf544749a74e3018369bb30.jpg"
+              alt="">
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/rsmxDd57_c60c0a02302b443a8599e4b565e3f542.jpg"
+              alt="">
+
+          </div>
+        </div>
+        <div class="row g-1">
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/pOUFx7Yk_1f1aade0f33d4d7baf622a9eb3502cb5.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/odZyE2Ii_2647e782ba98465cb6c8aa6f5dd77d26.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/OoWHW7CZ_504c31ff6cbe4d7ab04e02dca8c38b78.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/VKzVQu3A_0ed90bfb4f3740afbcc61aa8a7109445.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/RYMjxwpf_c75bb124d411422d9b7ce3cb58650c00.jpg"
+              alt="">
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/gG6vjm0y_94f74c13330c453dbf82be77578f0582.jpg"
+              alt="">
+
+          </div>
+        </div>
+        <div class="row g-1">
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/w8t4Rd1r_fcdd2385f0da4469bb35dd6f89dbcc09.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/sJ9rnoBN_d7ad4c4125bf4ba3be0af3da00191d69.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/YTUL6I8N_4b96036a32104e358fcc4ebe2cfd56b0.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/k1stlD4k_fa88bda98d78459995f1e3773b0f9702.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/3kESNWsT_4cbdd5b0c6e5456baca145457bbaadec.jpg"
+              alt="">
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/8NFQclkY_65cc0e474874440c9fdc633d326dc6e1.jpg"
+              alt="">
+
+          </div>
+        </div>
+        <div class="row g-1">
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/qpuM4xrR_066337a3ccb14d438ebcd255dd8ae949.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/m3ZHbmW2_65b3e46433564e20b6cd352c6344b72f.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/aX7NOVkk_cba897e8fd304f0da3f5150401690b3f.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/vHNvQt7Z_34703c56453d4368b2becd80de00cebb.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+
+            <img
+              src="https://assets.myntassets.com/w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/7uZkdquN_b62cdfbcc07a423e9a63915d1db3fa5e.jpg"
+              alt="">
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-6">
+            <img
+              src="https://assets.myntassets.com/f_webp,w_163,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/a5fvIwxg_ac624e08d4e549c3b5fb2a4065c1b8b2.jpg"
+              alt="">
+
+          </div>
+        </div>
+        <div class="row g-1 container-fluid justify-content-center">
+          <div class="col-lg-2 col-md-3 col-sm-4 col-4">
+            <img
+              src="https://assets.myntassets.com/w_196,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/TZq8BVaS_062b9eec7aa9470ea927b298cddbf8ba.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-4">
+            <img
+              src="https://assets.myntassets.com/w_196,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/WYejLEj0_163d3d4f4b6549b782e542d327a0fd14.jpg"
+              alt="">
+
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4 col-4">
+            <img
+              src="https://assets.myntassets.com/w_196,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/14/p1UPWpLz_18c6d5edd5ef4ea3b1f80082ec67037c.jpg"
+              alt="">
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+  <footer class="footer-section mt-5">
+    <div class="container py-5">
+
+      <div class="row">
+
+        <!-- Online Shopping -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h6 class="footer-title">ONLINE SHOPPING</h6>
+
+          <ul class="list-unstyled">
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Kids</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Beauty</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+
+          <h6 class="footer-title mt-4">USEFUL LINKS</h6>
+
+          <ul class="list-unstyled">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Site Map</a></li>
+            <li><a href="#">Corporate Information</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Policies -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h6 class="footer-title">CUSTOMER POLICIES</h6>
+
+          <ul class="list-unstyled">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Terms Of Use</a></li>
+            <li><a href="#">Track Orders</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Cancellation</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- App -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h6 class="footer-title">EXPERIENCE MYNTRA APP ON MOBILE</h6>
+
+          <div class="d-flex gap-2 mb-4">
+            <img
+              src="https://constant.myntassets.com/web/assets/img/80cc455a-92d2-4b5c-a038-7da0d92af33f1539674178924-google_play.png"
+              class="store-img" alt="Google Play">
+            <img
+              src="https://constant.myntassets.com/web/assets/img/bc5e11ad-0250-420a-ac71-115a57ca35d51539674178941-apple_store.png"
+              class="store-img" alt="App Store">
+          </div>
+
+          <h6 class="footer-title">KEEP IN TOUCH</h6>
+
+          <div class="social-icons">
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-twitter"></i>
+            <i class="bi bi-youtube"></i>
+            <i class="bi bi-instagram"></i>
+          </div>
+        </div>
+
+        <!-- Guarantee -->
+        <div class="col-lg-3 col-md-6">
+          <div class="mb-4">
+            <strong>100% ORIGINAL</strong>
+            guarantee for all products
+          </div>
+
+          <div>
+            <strong>Return within 14 days</strong>
+            of receiving your order
+          </div>
+        </div>
+
+      </div>
+
+      <hr>
+
+      <h6 class="footer-title">POPULAR SEARCHES</h6>
+
+      <p class="popular-searches">
+        Makeup | Dresses | T-Shirts | Sandals | Handbags |
+        Watches | Bags | Shoes | Smart Watches | Saree |
+        Jewellery | Tops | Kurtis | Sports Shoes
+      </p>
+
+    </div>
+  </footer>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

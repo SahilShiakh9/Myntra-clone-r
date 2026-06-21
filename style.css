@@ -1,0 +1,738 @@
+.nav {
+    padding-left: 40px;
+} 
+
+.nav-item-s {
+    margin: 10px 10px;
+    transition: left .2s ease-out, width .2s ease-out;
+}
+.navbar{
+    padding: 9px 50px;
+}
+.navbarcolor{
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    z-index: 9999;
+}
+
+.search-container {
+    position: relative;
+    max-width: 550px; 
+}
+
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%; 
+    transform: translateY(-50%);
+    z-index: 5;
+    display: flex;
+    align-items: center;
+}
+
+.custom-search {
+    background-color: #f5f5f6 !important;
+    border: 1px solid transparent !important;
+    border-radius: 4px !important;
+    padding: 10px 10px 10px 45px !important; 
+    font-size: 14px;
+    color: #282c3f;
+    height: 40px;
+}
+
+.custom-search:focus {
+    background-color: #ffffff !important;
+    border-color: #f5f5f6 !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.utility-nav {
+    padding-left: 20px;
+}
+
+.utility-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #282c3f;
+    text-decoration: none;
+}
+
+
+.utility-item i {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    margin-bottom: 2px;
+}
+
+
+.utility-text {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+
+.utility-item:hover {
+    color: #ff3f6c; 
+}
+
+
+.dropdown-hover-wrapper {
+    position: static !important; 
+}
+
+.mega-dropdown-panel{
+
+    position:absolute;
+    top:100%;
+    left:0;
+
+    width:100%;
+
+    background:#fff;
+
+    border-top:1px solid #f5f5f6;
+
+    box-shadow:0 12px 20px rgba(0,0,0,.08);
+
+    padding-left:10%;
+    padding-right:10%;
+
+    z-index:1000;
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(15px);
+
+    transition:
+    opacity .25s ease,
+    transform .25s ease,
+    visibility .25s ease;
+}
+
+.dropdown-hover-wrapper:hover .mega-dropdown-panel{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+}
+
+.nav-item-s{
+    position:relative;
+}
+
+.nav-item-s .nav-link{
+    position:relative;
+    padding:10px 0;
+}
+
+.nav-item-s .nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-22px;
+
+    width:100%;
+
+    height:4px;
+
+    transform:scaleX(0);
+
+    transition:.25s ease;
+}
+.men-menu .nav-link::after{
+    background:#ee5f73;
+}
+
+.men-menu:hover .nav-link::after{
+    transform:scaleX(1);
+}
+.women-menu .nav-link::after{
+    background:#fb56c1;
+}
+
+.women-menu:hover .nav-link::after{
+    transform:scaleX(1);
+}
+.kids-menu .nav-link::after{
+    background:#f26a10;
+}
+
+.kids-menu:hover .nav-link::after{
+    transform:scaleX(1);
+}
+.home-menu .nav-link::after{
+    background:#f2c210;
+}
+
+.home-menu:hover .nav-link::after{
+    transform:scaleX(1);
+}
+.beauty-menu .nav-link::after{
+    background:#0db7af;
+}
+
+.beauty-menu:hover .nav-link::after{
+    transform:scaleX(1);
+}
+.genz-menu .nav-link::after{
+    background:#4a90e2;
+}
+
+.genz-menu:hover .nav-link::after{
+    transform:scaleX(1);
+}
+.studio-menu .nav-link::after{
+    background:#ff3f6c;
+}
+
+.studio-menu:hover .nav-link::after{
+    transform:scaleX(1);
+}
+
+/* 4. Column typography and links format adjustments */
+.dropdown-column {
+    min-width: 150px;
+    padding: 10px;
+}
+
+.column-heading {
+    color: #ff3f6c; /* Myntra signature brand pink link highlight */
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.column-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.column-links li {
+    margin-bottom: 6px;
+}
+
+.column-links li a {
+    color: #282c3f;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* Subtle dark contrast link feedback whenever user sweeps links pointer matrix */
+.column-links li a:hover {
+    font-weight: 700; /* Makes text bold on hover just like Myntra */
+}
+
+.action-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-decoration:none;
+
+    color:#282c3f;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    cursor:pointer;
+}
+
+.action-item i{
+
+    font-size:18px;
+
+    margin-bottom:4px;
+}
+
+.action-item:hover{
+
+    color:#ff3f6c;
+}
+
+
+
+
+/* Active slide dot tracking color indicator state shift */
+
+#myntraHeroSlider{
+    overflow: visible;
+}
+
+.carousel-indicators.custom-dots{
+    bottom: -35px !important;
+}
+.custom-dots button{
+    width: 6px !important;
+    height: 6px !important;
+    border-radius: 50%;
+    background-color: black;
+}
+
+/* Section Title Typography Styles */
+.shop-category-heading {
+    color: #3e4152;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+/* FIXED: Overrides Bootstrap default slider engine widths safely */
+
+/* 1. Removes responsive side-gaps so the image sits flush against mobile borders */
+
+
+
+
+
+/* Maintain responsive height layout logic transitions on small mobile viewports */
+@media (max-width: 768px) {
+    .hero-img {
+        height: 240px !important;
+    }
+}
+
+/* Removes any remaining padding on the parent slider containers */
+.hero-carousel-section {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    width: 100% !important;
+}
+
+/* FORCES TRUE 100% SCREEN-WIDTH SIZING WITHOUT SIDE GAPS */
+.hero-img {
+    width: 100% !important;        /* Fills the viewport width edge-to-edge */
+    height: auto !important;       /* Scales height proportionally */
+    max-width: 100% !important;    /* FIXED: Overrides the old 980px grid lock */
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+/* Adjusts dot indicator positions dynamically below full bleed layout images */
+.custom-dots {
+    bottom: 10px !important;
+}
+
+
+
+.shop-category img{
+    width:100%;
+    height:320px;
+    object-fit:contain;
+}
+
+.footer-section{
+    background:#fafbfc;
+    border-top:1px solid #eaeaec;
+}
+
+.footer-title{
+    font-size:12px;
+    font-weight:700;
+    color:#282c3f;
+    margin-bottom:15px;
+}
+
+.footer-section ul li{
+    margin-bottom:8px;
+}
+
+.footer-section a{
+    text-decoration:none;
+    color:#696b79;
+    font-size:14px;
+}
+
+.footer-section a:hover{
+    color:#ff3f6c;
+}
+
+.store-img{
+    height:40px;
+}
+
+.social-icons i{
+    font-size:24px;
+    margin-right:15px;
+    color:#696b79;
+    cursor:pointer;
+}
+
+.popular-searches{
+    color:#696b79;
+    font-size:14px;
+    line-height:1.8;
+}
+
+.navbar-logo{
+    width: 60px;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+@media(max-width:992px){
+
+    .mega-dropdown-panel{
+        display:none !important;
+    }
+
+}
+
+@media(max-width:768px){
+
+.utility-nav{
+    justify-content:center;
+    gap:15px !important;
+}
+
+.utility-text{
+    font-size:10px;
+}
+
+}
+
+
+
+.nav-item-s{
+    position: relative;
+}
+
+.nav-item-s .nav-link{
+    position: relative;
+    transition: all .3s ease;
+}
+
+.nav-item-s .nav-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -18px;
+    width: 0%;
+    height: 4px;
+    transition: width .3s ease;
+}
+
+.men-menu:hover .nav-link::after{
+    width:100%;
+    background:#ee5f73;
+}
+
+.women-menu:hover .nav-link::after{
+    width:100%;
+    background:#fb56c1;
+}
+
+.kids-menu:hover .nav-link::after{
+    width:100%;
+    background:#f26a10;
+}
+
+.home-menu:hover .nav-link::after{
+    width:100%;
+    background:#f2c210;
+}
+
+.beauty-menu:hover .nav-link::after{
+    width:100%;
+    background:#0db7af;
+}
+
+.genz-menu:hover .nav-link::after{
+    width:100%;
+    background:#4a90e2;
+}
+
+.studio-menu:hover .nav-link::after{
+    width:100%;
+    background:#ff3f6c;
+}
+
+.men-menu:hover .nav-link{
+    color:#ee5f73 !important;
+}
+
+.women-menu:hover .nav-link{
+    color:#fb56c1 !important;
+}
+
+.kids-menu:hover .nav-link{
+    color:#f26a10 !important;
+}
+.home-menu:hover .nav-link{
+    color:#f2c210 !important;
+}
+
+.beauty-menu:hover .nav-link{
+    color:#0db7af !important;
+}
+
+.genz-menu:hover .nav-link{
+    color:#4a90e2 !important;
+}
+.studio-menu:hover .nav-link{
+    color:#ff3f6c !important;
+}
+
+.mega-dropdown-panel{
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(10px);
+    transition:all .25s ease;
+}
+
+
+
+/* Vertical Tab */
+
+.offer-tab{
+    position:absolute;
+    right:0;
+    top:0;
+
+    width:44px;
+    height:290px;
+
+    background:#535766;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    font-weight:700;
+    letter-spacing:1px;
+
+    writing-mode:vertical-rl;
+    transform:rotate(180deg);
+
+    box-shadow:-4px 0 10px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.offer-tab:hover{
+    background:#3f414d;
+}
+
+.offer-tab .arrow{
+    font-size:18px;
+    margin-bottom:15px;
+    transition:.3s;
+}
+
+/* Drawer */
+
+.offer-drawer{
+    position:absolute;
+
+    top:0;
+    right:-420px;
+
+    width:380px;
+    height:290px;
+
+    background:#fff6f6;
+
+    box-shadow:0 0 25px rgba(0,0,0,.15);
+
+    transition:right .4s cubic-bezier(.22,.61,.36,1);
+
+    overflow:hidden;
+}
+
+.offer-drawer.active{
+    right:44px;
+}
+
+.offer-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 20px;
+
+    background:white;
+    border-bottom:1px solid #eee;
+}
+
+.offer-header h2{
+    margin:0;
+    font-size:40px;
+    font-weight:700;
+}
+
+.offer-header button{
+    border:none;
+    background:none;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.offer-content{
+    padding:20px;
+}
+
+.offer-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.coupon-box{
+    background:white;
+    padding:15px;
+    border:2px dashed #ff3f6c;
+    margin:15px 0;
+}
+
+.coupon-box h4{
+    margin:5px 0;
+    color:#ff3f6c;
+}
+
+.signup-btn{
+    width:100%;
+    border:none;
+    padding:14px;
+    background:#ff3f6c;
+    color:white;
+    font-weight:700;
+    border-radius:4px;
+    transition:.3s;
+}
+
+.signup-btn:hover{
+    transform:translateY(-2px);
+}
+
+.offer-features{
+    margin-top:18px;
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+}
+/* Coupon Strip */
+
+.offer-widget{
+    position:fixed;
+    right:0;
+    top:250px;
+    z-index:999;
+}
+
+/* Notification Bell */
+
+.notification-widget{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    z-index:9999;
+}
+
+.offer-trigger{
+    position:relative;
+    background:#fff;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.offer-count{
+    position:absolute;
+    top:-8px;
+    right:-8px;
+    background:#ff3f6c;
+    color:#fff;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.offer-panel{
+
+    position:absolute;
+
+    bottom:60px;
+    right:0;
+
+    width:350px;
+    height:500px;
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:all .3s ease;
+}
+
+.offer-panel.show{
+
+    opacity:1;
+    visibility:visible;
+
+    transform:translateY(0);
+}
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.2);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+
+.offer-trigger{
+    animation:floatBell 2s infinite;
+}
+
+.offer-count{
+    animation:pulse 1.5s infinite;
+}
+.offer-tab.active .arrow{
+    transform:rotate(180deg);
+}
