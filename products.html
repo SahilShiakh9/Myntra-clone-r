@@ -1,26 +1,126 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
+
 <head>
-    <title>Products</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products - Myntra Clone</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <nav class="navbar navbar-expand-lg navbarcolor sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img class="navbar-logo"
+          src="https://cdn.freelogovectors.net/wp-content/uploads/2021/02/myntra-logo-freelogovectors.net_.png"
+          alt="Myntra">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-<h2 class="m-4">Products</h2>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 product-nav">
+          <li class="nav-item nav-item-s men-menu"><a class="nav-link text-dark fw-bold" href="products.html?category=men-casual">MEN</a></li>
+          <li class="nav-item nav-item-s women-menu"><a class="nav-link text-dark fw-bold" href="products.html?category=women-western">WOMEN</a></li>
+          <li class="nav-item nav-item-s kids-menu"><a class="nav-link text-dark fw-bold" href="products.html?category=kids">KIDS</a></li>
+          <li class="nav-item nav-item-s home-menu"><a class="nav-link text-dark fw-bold" href="products.html?category=home">HOME</a></li>
+          <li class="nav-item nav-item-s beauty-menu"><a class="nav-link text-dark fw-bold" href="products.html?category=beauty">BEAUTY</a></li>
+          <li class="nav-item nav-item-s genz-menu"><a class="nav-link text-dark fw-bold" href="products.html?category=offers">GENZ</a></li>
+          <li class="nav-item nav-item-s studio-menu"><a class="nav-link text-dark fw-bold" href="products.html?category=offers">STUDIO</a></li>
+        </ul>
 
-<div class="container">
+        <div class="search-container flex-grow-1 mx-4">
+          <span class="search-icon"><i class="bi bi-search"></i></span>
+          <input class="form-control custom-search" type="search" placeholder="Search for products, brands and more">
+        </div>
 
-    <div class="row" id="productContainer">
-
+        <div class="d-flex align-items-center gap-4 ms-auto utility-nav">
+          <div class="action-item"><i class="bi bi-person"></i><span>Profile</span></div>
+          <div class="action-item"><i class="bi bi-heart"></i><span>Wishlist</span></div>
+          <div class="action-item"><i class="bi bi-bag"></i><span>Bag</span></div>
+        </div>
+      </div>
     </div>
+  </nav>
 
-</div>
+  <main class="product-page">
+    <section class="product-heading">
+      <p class="breadcrumb-line">Home / <strong id="breadcrumbTitle">Nu Best Seller Styles</strong></p>
+      <h1><span id="productTitle">Nu Best Seller Styles</span> <small>- <span id="totalItems">75,207 items</span></small></h1>
+    </section>
 
-<script src="product.js"></script>
+    <section class="product-toolbar">
+      <strong>FILTERS</strong>
+      <button type="button">Bundles <i class="bi bi-chevron-down"></i></button>
+      <button type="button">Country of Origin <i class="bi bi-chevron-down"></i></button>
+      <button type="button">Size <i class="bi bi-chevron-down"></i></button>
+      <label class="sort-select">
+        Sort by : <strong>Recommended</strong>
+        <i class="bi bi-chevron-down"></i>
+      </label>
+    </section>
 
+    <section class="product-layout">
+      <aside class="product-sidebar">
+        <div class="filter-group">
+          <label class="product-filter-option"><input type="radio" name="gender"><span>Men</span></label>
+          <label class="product-filter-option"><input type="radio" name="gender"><span>Women</span></label>
+          <label class="product-filter-option"><input type="radio" name="gender"><span>Boys</span></label>
+          <label class="product-filter-option"><input type="radio" name="gender"><span>Girls</span></label>
+        </div>
+
+        <div class="filter-group">
+          <h2>CATEGORIES <i class="bi bi-search"></i></h2>
+          <div id="filterList"></div>
+          <a class="more-filter" href="#">+ 417 more</a>
+        </div>
+
+        <div class="filter-group">
+          <h2>BRAND <i class="bi bi-search"></i></h2>
+          <label class="product-filter-option"><input type="checkbox"><span>Roadster</span><small>(7501)</small></label>
+          <label class="product-filter-option"><input type="checkbox"><span>HRX by Hrithik Roshan</span><small>(2501)</small></label>
+          <label class="product-filter-option"><input type="checkbox"><span>HIGHLANDER</span><small>(2390)</small></label>
+          <label class="product-filter-option"><input type="checkbox"><span>Tokyo Talkies</span><small>(1643)</small></label>
+        </div>
+      </aside>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </section>
+  </main>
+
+  <div class="offer-widget">
+    <div class="offer-tab" id="offerTab">
+      <span class="arrow" id="offerArrow">❯</span>
+      <span>UPTO Rs.200 OFF</span>
+    </div>
+    <div class="offer-drawer" id="offerDrawer">
+      <div class="offer-header">
+        <h2>200 OFF</h2>
+        <button id="closeCouponDrawer">x</button>
+      </div>
+      <div class="offer-content">
+        <p class="offer-title">Avail Upto Rs.200 OFF</p>
+        <div class="coupon-box">
+          <p>Coupon Code</p>
+          <h4>MYNTRASAVE</h4>
+          <small>Applicable on first order</small>
+        </div>
+        <button class="signup-btn">SIGN UP NOW</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>

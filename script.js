@@ -1,19 +1,19 @@
 const logo = document.querySelector(".navbar-logo");
 
-logo.addEventListener("mouseenter", () => {
+logo?.addEventListener("mouseenter", () => {
     logo.style.transform = "scale(1.15) rotate(10deg)";
 });
 
-logo.addEventListener("mouseleave", () => {
+logo?.addEventListener("mouseleave", () => {
     logo.style.transform = "scale(1) rotate(0deg)";
 });
 
 const offerTab = document.getElementById("offerTab");
 const offerDrawer = document.getElementById("offerDrawer");
 const offerArrow = document.getElementById("offerArrow");
-const closeOffer = document.getElementById("closeOffer");
+const closeOffer = document.getElementById("closeCouponDrawer");
 
-offerTab.addEventListener("click", () => {
+offerTab?.addEventListener("click", () => {
 
     offerDrawer.classList.toggle("active");
 
@@ -25,7 +25,7 @@ offerTab.addEventListener("click", () => {
     }
 });
 
-closeOffer.addEventListener("click", () => {
+closeOffer?.addEventListener("click", () => {
     offerDrawer.classList.remove("active");
     offerArrow.style.transform = "rotate(0deg)";
 });
@@ -40,7 +40,7 @@ $(document).ready(function(){
 
     });
 
-    $("#closeNotification").click(function(){
+    $("#closeNotificationPanel").click(function(){
 
         $("#offerPanel").removeClass("show");
 
@@ -54,7 +54,7 @@ $(document).ready(function(){
 
     });
 
-    $("#closeCoupon").click(function(){
+    $("#closeCouponDrawer").click(function(){
 
         $("#offerDrawer").removeClass("active");
 
